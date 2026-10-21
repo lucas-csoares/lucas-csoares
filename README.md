@@ -12,11 +12,11 @@ Desenvolvedor fullstack do projeto [GraphTest](https://github.com/lucas-csoares/
 
 ### Tecnologias
 
-Backend `Java` `Spring` `Python` `C#` 
+Backend `Java` `Spring` `NestJS`
 
 Database `SQL` `PostgreSQL` `MySQL` `MongoDB` `Neo4J`
 
-Frontend `TypeScript` `React` `Angular`
+Frontend `TypeScript` `React` `Next.js` `Angular`
 
 Ferramentas `Git` `IntelliJ IDEA` `VS Code` `Postman` 
 
